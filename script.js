@@ -2,7 +2,7 @@
 
 // User-provided destination for promotional buttons.
 // Official app, support, and privacy-policy links remain unchanged.
-const AFFILIATE_URL = 'https://www.ipvanish.com/exclusive/';
+const AFFILIATE_URL = 'https://affiliate.ipvanish.com/aff_c?offer_id=1&aff_id=3987';
 
 document.querySelectorAll('[data-affiliate]').forEach(link => {
   link.href = AFFILIATE_URL;
