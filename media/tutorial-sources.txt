@@ -1,0 +1,7 @@
+Independent Windows setup tutorial.
+Voice: Microsoft en-US-AvaMultilingualNeural (synthetic).
+Current download page captured for this revision:
+https://www.ipvanish.com/vpn-setup/windows/
+Installer and app screenshots from the official Windows guide (earlier app version):
+https://support.ipvanish.com/hc/en-us/articles/6240455509403-IPVanish-for-Windows-Guide
+Reference screenshots are not a live installation or a user's live connection.
